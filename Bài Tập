@@ -1,0 +1,34 @@
+fun sayHello() {
+    print("Nhập tên: ")
+    val name = readLine() ?: "Bạn"
+    println("Xin chào, $name")
+}
+
+fun add() {
+    print("Nhập số thứ 1: ")
+    val a = readLine()?.toIntOrNull() ?: 1
+    print("Nhập số thứ 2: ")
+    val b = readLine()?.toIntOrNull() ?: 3
+    val result = a + b
+    println("$a + $b = $result")
+}
+
+fun calculateAverage() {
+    print("Nhập số thứ 1 (thực): ")
+    val a = readLine()?.toDoubleOrNull() ?: 1.0
+    print("Nhập số thứ 2 (thực): ")
+    val b = readLine()?.toDoubleOrNull() ?: 0.2
+    val average = (a + b) / 2
+    println("Trung bình của $a và $b = %.2f".format(average))
+}
+
+fun main() {    
+    println("Hàm 1: sayHello")
+    sayHello()
+    
+    println("\nHàm 2: add")
+    add()
+    
+    println("\nHàm 3: calculateAverage")
+    calculateAverage()
+}
